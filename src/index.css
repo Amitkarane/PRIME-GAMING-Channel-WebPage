@@ -5,6 +5,11 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(120deg, #ea00ff 0%, #01aeb7 40%, #3300ff 100%);
+  background-repeat: no-repeat;
+  background-attachment: fixed; /* optional, for full-page smoothness */
+  background-size: cover;
+
 }
 
 code {

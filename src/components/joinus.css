@@ -1,0 +1,13 @@
+button{
+    background: linear-gradient(85deg,rgb(32, 215, 252) 0%,rgb(0, 221, 255) 100%);
+    padding: 10px 20px;
+    font-size: 16px;
+    margin-left: 10px;
+    margin-bottom: -10px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    display: inline-flex;
+    justify-content: center;   
+    gap: 20px; 
+}
