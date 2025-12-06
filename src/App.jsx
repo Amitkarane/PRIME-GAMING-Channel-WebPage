@@ -60,8 +60,8 @@ function App() {
       <h4><b><ins><i>You Can Join Us On</i></ins></b></h4><br /><br />
       <menu>
         <TabButton onSelect={()=>handleSelect('discord')}>Discord</TabButton>
-        <TabButton onSelect={()=>handleSelect('socialMedia')}>Social Media</TabButton>
-        <TabButton onSelect={()=>handleSelect('aboutChannel')}>About Channel</TabButton>
+        <TabButton onSelect={()=>handleSelect('socialMedia')}>Social</TabButton>
+        <TabButton onSelect={()=>handleSelect('aboutChannel')}>About</TabButton>
       </menu>
       <div className='container' id='contents'>{tabContent}</div><br />
       <br />
