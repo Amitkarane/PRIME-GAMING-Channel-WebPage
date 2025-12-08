@@ -1,3 +1,25 @@
+import livelogo from "./images/live stream.png";
+import highlight from "./images/highlights.png";
+import entertaining from "./images/entertaining.png";
+
+export const CONCEPTS=[
+  {
+    img: livelogo,
+    title: 'Live Stream',
+    description: 'Experience high-energy gameplay in real time.Join live sessions packed with action and interaction.Stay connected and never miss a moment of the thrill.'
+  },
+  {
+    img: highlight,
+    title: 'Gaming Highlights',
+    description: 'Catch the best moments from our top gaming sessions.Fast, exciting clips showcasing skill and epic plays.Perfect for reliving the hype in just seconds.'  
+  },
+  {
+    img: entertaining,
+    title: 'Entertaining Content',
+    description: 'Fun, engaging videos crafted for pure enjoyment.From challenges to reactions — always fresh and exciting.Content that keeps you watching and wanting more.' 
+  }
+]
+
 export const EXAMPLES = {
   discord: {
     title: 'Discord',
