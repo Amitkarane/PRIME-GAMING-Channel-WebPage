@@ -1,0 +1,19 @@
+.imglogo {
+    padding-top: 10px;
+    display: block;
+    margin: 0 auto;
+    width: 130px;
+    height: 150px;
+}
+h3{
+  font-family: 'Montserrat', sans-serif;
+  font-size: 48px;
+  font-weight: 800;
+  letter-spacing: 4px;
+  text-align: center;
+  color: #ffffff; 
+  text-shadow: 
+      0 0 10px #000000,
+      0 0 20px #00eaff,
+      0 0 40px #00eaffd1;
+}
