@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/PRIME-GAMING-Channel-WebPage/static/css/main.61314f7a.css",
+    "main.js": "/PRIME-GAMING-Channel-WebPage/static/js/main.c40eb56a.js",
+    "static/js/453.d9703647.chunk.js": "/PRIME-GAMING-Channel-WebPage/static/js/453.d9703647.chunk.js",
+    "static/media/entertaining.png": "/PRIME-GAMING-Channel-WebPage/static/media/entertaining.9640d0d7b9f4a4fef521.png",
+    "static/media/highlights.png": "/PRIME-GAMING-Channel-WebPage/static/media/highlights.a7a1f4c14ae267885a9f.png",
+    "static/media/live stream.png": "/PRIME-GAMING-Channel-WebPage/static/media/live stream.e7aa30f3bda9f4a85f13.png",
+    "static/media/prime logo.png": "/PRIME-GAMING-Channel-WebPage/static/media/prime logo.9f6e14f67a419a58fd64.png",
+    "static/media/logo.svg": "/PRIME-GAMING-Channel-WebPage/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/PRIME-GAMING-Channel-WebPage/index.html",
+    "main.61314f7a.css.map": "/PRIME-GAMING-Channel-WebPage/static/css/main.61314f7a.css.map",
+    "main.c40eb56a.js.map": "/PRIME-GAMING-Channel-WebPage/static/js/main.c40eb56a.js.map",
+    "453.d9703647.chunk.js.map": "/PRIME-GAMING-Channel-WebPage/static/js/453.d9703647.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.61314f7a.css",
+    "static/js/main.c40eb56a.js"
+  ]
+}
